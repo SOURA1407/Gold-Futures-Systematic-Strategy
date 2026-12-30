@@ -1,0 +1,5 @@
+Index,Test,Total Return (%),CAGR (%),Volatility (%),Sharpe,Max Drawdown (%),Avg Exposure (%),Turnover (x/yr)
+0.0,rebalance_band,86.570,17.166,12.221,1.358,-15.071,59.224,5.601
+0.05,rebalance_band,85.186,16.945,11.741,1.392,-14.720,56.563,4.527
+0.1,rebalance_band,64.315,13.446,11.655,1.141,-17.162,54.563,3.854
+0.2,rebalance_band,81.314,16.319,10.664,1.471,-11.320,50.801,2.612
