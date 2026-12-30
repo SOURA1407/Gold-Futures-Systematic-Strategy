@@ -1,0 +1,12 @@
+Index,Value
+Source,Yahoo Finance via yfinance
+Ticker,GC=F
+Rows,1749
+First date,2020-01-02
+Last completed bar,2026-12-11
+Downloaded at (UTC),2026-12-12T06:43:36.386994+00:00
+OHLC hard errors,0
+Large close-to-close moves,6
+Large overnight gaps,5
+Calendar gaps > 5 days,0
+Missing volume rows,0
