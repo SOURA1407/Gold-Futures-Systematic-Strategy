@@ -1,0 +1,5 @@
+Index,Test,Total Return (%),CAGR (%),Volatility (%),Sharpe,Max Drawdown (%),Avg Exposure (%),Turnover (x/yr)
+10,vol_window,74.328,15.164,11.960,1.241,-20.015,55.019,8.519
+20,vol_window,85.186,16.945,11.741,1.392,-14.720,56.563,4.527
+40,vol_window,83.931,16.743,12.614,1.291,-15.152,58.888,2.605
+60,vol_window,69.517,14.348,12.467,1.138,-14.896,57.891,3.617
