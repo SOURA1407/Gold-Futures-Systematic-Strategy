@@ -72,3 +72,8 @@ The strategy reduced realised volatility and drawdown in this sample, but did **
 
 - [Yahoo Finance – GC=F historical data](https://finance.yahoo.com/quote/GC%3DF/history/)
 - [yfinance download documentation](https://ranaroussi.github.io/yfinance/reference/api/yfinance.download.html)
+
+
+## Research report
+
+The accompanying PDF report is available at [`reports/Gold_Futures_Trend_Following_Research_Report_Revised.pdf`](reports/Gold_Futures_Trend_Following_Research_Report_Revised.pdf).
