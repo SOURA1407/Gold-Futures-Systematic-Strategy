@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.env
+.DS_Store
+Thumbs.db
+
+# Downloaded market data and local run metadata
+/data/*
+!/data/README.md
+
+# Local logs
+*.log
