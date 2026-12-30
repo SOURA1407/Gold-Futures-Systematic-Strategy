@@ -1,0 +1,4 @@
+Index,Test,Total Return (%),CAGR (%),Volatility (%),Sharpe,Max Drawdown (%),Avg Exposure (%),Turnover (x/yr)
+None,train_window_years,85.186,16.945,11.741,1.392,-14.72,56.563,4.527
+3,train_window_years,86.805,17.204,12.204,1.362,-14.72,58.893,4.519
+2,train_window_years,73.402,15.008,12.155,1.212,-14.72,59.136,5.567
