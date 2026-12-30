@@ -1,0 +1,6 @@
+Index,Total Return (%),CAGR (%),Volatility (%),Sharpe,Max Drawdown (%),Avg Exposure (%),Turnover (x/yr)
+Strategy (WF trend + vol),85.186,16.945,11.741,1.392,-14.720,56.563,4.527
+Buy & Hold,102.154,19.579,20.904,0.961,-34.278,100.000,0.254
+Exposure-matched B&H (diagnostic),52.120,11.245,11.824,0.961,-20.364,56.563,0.144
+Vol-target only,76.854,15.585,13.244,1.160,-21.574,72.138,3.940
+Trend only,118.431,21.954,18.224,1.181,-23.907,77.419,2.032
