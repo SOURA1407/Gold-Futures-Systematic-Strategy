@@ -17,7 +17,7 @@ Does a moving-average trend filter combined with volatility-targeted position si
 
 ## Headline out-of-sample results
 
-The uploaded research report records the following results for 4 January 2023–11 December 2026:
+The recorded notebook run covers 4 January 2023–11 December 2026 (992 daily observations).
 
 | Metric | Walk-forward strategy | Buy & Hold |
 |---|---:|---:|
@@ -26,8 +26,32 @@ The uploaded research report records the following results for 4 January 2023–
 | Sharpe ratio | 1.392 | 0.961 |
 | Maximum drawdown | -14.72% | -34.28% |
 | Annualised volatility | 11.74% | 20.90% |
+| Average exposure | 56.56% | 100.00% |
 
-The strategy reduced realised volatility and drawdown in this sample, but did **not** beat Buy & Hold in absolute return. Paired bootstrap intervals for Sharpe differences include zero; the apparent risk-adjusted advantage is therefore not statistically established.
+The strategy reduced realised volatility and drawdown in this sample, but did **not** beat Buy & Hold in absolute return. Paired stationary-block bootstrap intervals for Sharpe differences include zero; the apparent risk-adjusted advantage is therefore not statistically established.
+
+## Results and figures
+
+The `results/` directory contains exports from the executed notebook, not newly invented or manually reconstructed strategy outcomes.
+
+### Key tables
+
+- [Out-of-sample performance comparison](results/tables/oos_performance_comparison.csv)
+- [Annual performance](results/tables/annual_performance.csv)
+- [Walk-forward parameter selections](results/tables/walkforward_parameter_selections.csv)
+- [Paired bootstrap Sharpe comparison](results/tables/bootstrap_sharpe_comparison.csv)
+- [Market-regime performance](results/tables/regime_performance.csv)
+- [Transaction-cost sensitivity](results/tables/transaction_cost_sensitivity.csv)
+- [Execution-price sensitivity](results/tables/next_close_execution_sensitivity.csv)
+
+The remaining CSV exports cover data-quality checks, the training-only MA surface, leave-one-year-out concentration, rebalance bands, volatility lookbacks and targets, training-window and MA-grid sensitivity, and flagged gap sessions. See [results/tables/README.md](results/tables/README.md) for the full index.
+
+### Key figures
+
+- [Gold market-data overview](results/figures/01_actual_gold_data_overview.svg)
+- [Training-only MA parameter surface](results/figures/02_training_ma_heatmap.svg)
+- [Out-of-sample equity and drawdown](results/figures/03_oos_equity_drawdown.svg)
+- [Walk-forward exposure](results/figures/04_walkforward_exposure.svg)
 
 ## Repository layout
 
@@ -54,8 +78,8 @@ The strategy reduced realised volatility and drawdown in this sample, but did **
    python -m pip install -r requirements_quant_gold.txt
    ```
 
-3. Open the notebook in Jupyter or VS Code and run the cells from top to bottom.
-4. The notebook downloads daily OHLCV data from Yahoo Finance using `yfinance`. Data availability and returned history can change over time; the report's recorded results correspond to the data retrieval timestamp documented in the report.
+3. Open [the research notebook](notebooks/01_market_data_analysis_yahoo_gold_completed.ipynb) in Jupyter or VS Code and run the cells from top to bottom.
+4. The notebook downloads daily OHLCV data from Yahoo Finance using `yfinance`. It now writes tables to `results/tables/` and figures to `results/figures/`. Data availability and returned history can change over time; a fresh run may not reproduce the archived figures exactly.
 
 ## Important limitations
 
@@ -73,7 +97,6 @@ The strategy reduced realised volatility and drawdown in this sample, but did **
 - [Yahoo Finance – GC=F historical data](https://finance.yahoo.com/quote/GC%3DF/history/)
 - [yfinance download documentation](https://ranaroussi.github.io/yfinance/reference/api/yfinance.download.html)
 
-
 ## Research report
 
-The accompanying PDF report is available at [`reports/Gold_Futures_Trend_Following_Research_Report_Revised.pdf`](reports/Gold_Futures_Trend_Following_Research_Report_Revised.pdf).
+The accompanying PDF report is available at [reports/Gold_Futures_Trend_Following_Research_Report_Revised.pdf](reports/Gold_Futures_Trend_Following_Research_Report_Revised.pdf).
