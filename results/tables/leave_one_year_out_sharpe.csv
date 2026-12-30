@@ -1,0 +1,6 @@
+Index,Strategy Sharpe,Buy & Hold Sharpe
+All OOS years,1.392,0.961
+Exclude 2023,1.586,0.977
+Exclude 2024,1.298,0.830
+Exclude 2025,0.723,0.422
+Exclude 2026,1.886,1.808
