@@ -1,0 +1,5 @@
+Index,,Observations,CAGR (%),Volatility (%),Sharpe,Max Drawdown (%)
+Bullish,Strategy (WF trend + vol),845,22.424,12.452,1.688,-10.480
+Buy & Hold,845,30.935,19.857,1.458,-19.275
+Bearish,Strategy (WF trend + vol),130,-8.663,5.098,-1.752,-4.799
+Buy & Hold,130,-33.702,25.283,-1.498,-22.855
