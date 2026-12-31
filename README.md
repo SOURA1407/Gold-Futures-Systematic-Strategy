@@ -75,7 +75,7 @@ The remaining CSV exports cover data-quality checks, the training-only MA surfac
 
 ## Reproduction
 
-1. Create and activate a Python environment (Python 3.11 was used for the recorded run).
+1. Create and activate a Python 3.11.4 environment. The recorded notebook run reported pandas 3.0.5, NumPy 2.4.6 and Matplotlib 3.11.2.
 2. Install dependencies:
 
    ```bash
