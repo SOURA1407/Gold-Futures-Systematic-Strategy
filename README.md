@@ -30,6 +30,10 @@ The recorded notebook run covers 4 January 2023–11 December 2026 (992 daily ob
 
 The strategy reduced realised volatility and drawdown in this sample, but did **not** beat Buy & Hold in absolute return. Paired stationary-block bootstrap intervals for Sharpe differences include zero; the apparent risk-adjusted advantage is therefore not statistically established.
 
+### Walk-forward parameter selections
+
+The annual selection procedure selected the **20/100-day moving-average pair with a 12% annualised volatility target in each of the four test folds (2023–2026)**. Each selection used an expanding training window ending before the relevant test period. The selected settings and exact training/execution/test boundaries are archived in [the parameter-selection table](results/tables/walkforward_parameter_selections.csv).
+
 ## Results and figures
 
 The `results/` directory contains exports from the executed notebook, not newly invented or manually reconstructed strategy outcomes.
